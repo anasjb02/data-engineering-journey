@@ -1,23 +1,17 @@
-# আমার Data Engineering যাত্রা
+# My Data Engineering Journey
 
-Ostad Data Engineering Bootcamp, ব্যাচ ০১ — অক্টোবর ২০২৬ থেকে।
-এখানে ছয় মাসের সব কাজ জমা হচ্ছে।
+Ostad Data Engineering Bootcamp, Batch 01 (from October 2026).
 
-## আমি কে
-
-
-## এখন পর্যন্ত যা শিখেছি
-
-| সপ্তাহ | বিষয় | কাজ |
+| Module | Topic | Status |
 |---|---|---|
-| ১ | Data Engineering-এর পরিচয়, Linux command line | [লিংক] |
-| ২ | Git, GitHub, Python-এর শুরু | [লিংক] |
+| [1](module-01) | Getting started, Linux command line | Class 2 commands added |
+| [2](module-02) | Git, GitHub, Python basics | To do |
+| [3](module-03) | Control flow and reusable code | Payment totals added |
+| [4](module-04) | Data structures and file handling | To do |
+| [5](module-05) | Writing reliable code | To do |
+| [6](module-06) | Environments, config and CLI tools | To do |
+| [7](module-07) | Pandas | To do |
 
-## Stack
+**Stack:** Python, SQL, Linux, Git
 
-Python · SQL · Linux · Git
-
-
-## Reach out
-
-LinkedIn: https://www.linkedin.com/in/anas-jashim-bhuiyan-09475823a/
+**LinkedIn:** https://www.linkedin.com/in/anas-jashim-bhuiyan-09475823a/

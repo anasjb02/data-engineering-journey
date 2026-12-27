@@ -2,7 +2,7 @@ import os
 import my_tools
 
 # This looks for the course materials folder you already have
-DATA_PATH = "../ostad-de-bootcamp-main/module-02/data/raw_sales.txt"
+DATA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../ostad-de-bootcamp/module-02/data/raw_sales.txt")
 
 def read_lines(path):
     with open(path, encoding="utf-8") as f:
